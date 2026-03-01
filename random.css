@@ -1,0 +1,64 @@
+body{
+    justify-content: center;
+    font-family: sans-serif;
+    align-items: center;
+    display: flex;
+    height: 100vh;
+    background: linear-gradient(#5454ff,#64a0fa),rgb(35, 85, 249);
+}
+.container{
+    background-color: rgb(255, 255, 255);
+    padding: 40px;
+    text-align:center ;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+.box_gruop{
+    display: flex;
+    justify-content: space-between;
+    margin: 30px;
+    gap: 10px;
+
+}
+.box{
+    margin: 5px;
+    font-size: 38px;
+    width: 100px;
+    height: auto;
+    padding: 25px;
+        background: radial-gradient(rgb(82, 82, 230)),rgb(6, 68, 255);
+    color: yellow;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 7px 8px;
+    border-radius: 10px;
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+.card h2{
+    color: #903cff;
+    font-size: 63px;
+    margin: 5px;
+}
+#result{
+    font-size: 50px;
+    font-weight: bold;
+    margin: 40px;
+}
+button{
+    font-size: 30px;
+    width: 820px;
+    height: 60px;
+    border: none;
+    background: radial-gradient(rgb(82, 82, 230)),rgb(6, 68, 255);
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+button:hover{
+    color: yellow;
+    transform: scale(1.1);
+}
+.box:hover{
+    color: red;
+    transform: scale(1.1);
+}
